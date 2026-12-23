@@ -1,2 +1,2 @@
 # Titanic Survival Prediction
-Project status: Initial setup in progress.
+Project status: Proposal ready for review on proposal branch.
