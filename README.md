@@ -1,2 +1,2 @@
 # Titanic Survival Prediction
-Project status: Main branch updated with repo setup.
+Project status: Repository setup complete and proposal ready for review.
